@@ -1,0 +1,7 @@
+Put your recording here with one of these names:
+
+  our-song.mp3
+  our-song.m4a
+  our-song.wav
+
+The song starts when the gift is opened, loops while she looks around, and pauses if she plays a memory video.

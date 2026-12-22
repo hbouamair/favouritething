@@ -1,0 +1,12 @@
+Add your real photos and video here.
+
+Photos:
+  01.jpg, 02.jpg, 03.jpg, 04.jpg, 05.jpg, 06.jpg
+  Then open lib/gift.ts and change each photo src, for example:
+  src: "/memories/01.jpg"
+
+Video:
+  Put your video at public/memories/us.mp4
+  Keep the src as "/memories/us.mp4" in lib/gift.ts
+
+You can also change her name, your name, captions, and the letter in lib/gift.ts.
