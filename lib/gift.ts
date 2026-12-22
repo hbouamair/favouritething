@@ -27,16 +27,18 @@ export const gift = {
   memoriesSubtitle: "A few of my favorite ways you exist in the world",
   cinemaTitle: "Little films",
   letterTitle: "A letter for you",
+  letterPhoto: "/memories/hajar-letter.jpg",
+  letterPhotoCaption: "You and me",
   letterPoem: [
     "Some people come into a year and change the whole feeling of it.",
     "You did that for me.",
   ],
   letterBody: [
-    "Happy 24th birthday, Hajar.",
+    "Happy 24th birthday, sweetheart.",
     "You are the best thing that happened to me in 2026. I am happy I know you, and I am happy I have feelings for such a good girl. I will never take that for granted.",
     "I like you so much. I like your smile, your heart, and the way being around you makes me feel calm.",
     "I hope we can make more memories together. More laughs, more quiet nights, more little moments that are just ours.",
-    "Thank you for being you. I am so happy I found you.",
+    "Thank you for being you, sweetheart. I am so happy I found you.",
   ],
   letterSignoff: "With all my heart,",
   songSources: [
